@@ -34,6 +34,7 @@ The installers aren't signed yet, so your system asks once:
 | You decide what arrives | Every incoming transfer shows who's sending, how much, and a 6-digit code to match on both screens. "Always accept" skips the question for your own devices. |
 | Offload folders | Pick a folder, like your phone's Camera, and a computer. New files go over by themselves, and never twice. Copy keeps them; Move frees up space once the computer has saved them. |
 | Browse shared folders | Share folders in Settings. Your other devices tap this one to look inside and save files or whole folders. Read-only: nothing can be changed from the other side. |
+| Open and play | Open any file in another device's shared folder with its usual app. Videos and music start playing right away, while they arrive. On a computer, VLC, IINA or mpv play the most formats. |
 | Copy here, paste there | Send copied text to another device. Your own devices copy it right away; others ask first. |
 | Never start over | Pause, resume or cancel from either side, for a whole transfer or a single file. After a Wi-Fi drop, sleep or a restart, it picks up where it stopped. |
 | Live progress | Speed and time left for every transfer and every file, incoming and outgoing in one list. |
