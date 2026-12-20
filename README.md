@@ -39,7 +39,7 @@ The installers aren't signed yet, so your system asks once:
 | Never start over | Pause, resume or cancel from either side, for a whole transfer or a single file. After a Wi-Fi drop, sleep or a restart, it picks up where it stopped. |
 | Live progress | Speed and time left for every transfer and every file, incoming and outgoing in one list. |
 | Private and secure | Always encrypted (TLS 1.3, a key for each device). Every piece of every file is checked on arrival. No cloud, no account, no ads, no tracking. |
-| Stays out of the way | Desktop lives in the tray and keeps receiving with the window closed. Android keeps transfers going in the background. Light and dark themes. |
+| Stays out of the way | Desktop lives in the tray and keeps receiving with the window closed. Click the tray icon to see what's moving; the same panel opens by itself when someone wants to send you something, so you can accept or decline there. Android keeps transfers going in the background. Light and dark themes. |
 
 ## About
 
